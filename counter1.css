@@ -1,0 +1,15 @@
+container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#count {
+    font-size: 24px;
+    margin: 0 10px;
+}
+
+#clear-btn {
+    display: none;
+    margin-left: 20px;
+}
